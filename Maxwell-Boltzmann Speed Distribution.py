@@ -6,7 +6,7 @@ R = 8.31  # universal (molar) gas constant (R) J/mol*K
 # T = np.array([10, 300, 1000])  # Temperature (K)
 M_H2 = 2.016e-3
 M_O2 = 0.032
-# Molar Mass (kg/mol)
+# Molar Masses (kg/mol)
 
 k_b = 1.38e-23
 # Boltzmann Constant J/K
