@@ -51,7 +51,4 @@ space = np.linspace(0, 10000, 1000)
 for T in [10, 300, 1000]:
     plt.plot(space, P(space, M_H2, T))
 
-# plt.plot(v_p, P_p)
-# plt.plot(v_avg, P_avg)
-# plt.plot(v_rms, P_rms)
 plt.show()
